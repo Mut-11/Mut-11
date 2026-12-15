@@ -55,7 +55,7 @@ Deskripsi singkat project kamu: apa fungsinya dan untuk siapa.
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=Mut-11&show_icons=true&bg_color=fff0f7&title_color=e91e8c&text_color=7a2a52&icon_color=ff5fa2&border_color=ff9ec8&border_radius=12" alt="GitHub stats" />
 <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mut-11&layout=compact&bg_color=fff0f7&title_color=e91e8c&text_color=7a2a52&border_color=ff9ec8&border_radius=12" alt="Top languages" />
 <img src="https://streak-stats.demolab.com/?user=Mut-11&background=FFF0F7&ring=FF5FA2&fire=E91E8C&currStreakNum=7A2A52&currStreakLabel=E91E8C&sideNums=7A2A52&sideLabels=E91E8C&dates=B35C8A&stroke=FF9EC8&border=FF9EC8" alt="GitHub streak" />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mut-11&bg_color=fff0f7&color=e91e8c&line=ff5fa2&point=c2185b&area=true&hide_border=true" alt="Contribution graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mut-11&bg_color=fff0f7&color=e91e8c&line=ff5fa2&point=c2185b&area=true&hide_border=true" alt="Contribution graph" />
 </div>
 
 <img width="100%" src="./assets/divider.svg" alt="" />
